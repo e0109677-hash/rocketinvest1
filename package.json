@@ -1,0 +1,12 @@
+{
+  "name": "rocket-invest",
+  "version": "1.0.0",
+  "main": "rocketinvest.js",
+  "scripts": {
+    "start": "node rocketinvest.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
